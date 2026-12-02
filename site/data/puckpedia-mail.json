@@ -1,7 +1,14 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-01T18:40:11.479Z",
+  "updatedAt": "2026-12-02T00:40:10.823Z",
   "items": [
+    {
+      "id": "c66caef292615441e053",
+      "title": "Simon Edvinsson signs a 2-year, $19M contract with the Kraken",
+      "publishedAt": "2026-12-01T19:47:05.000Z",
+      "category": "Contract",
+      "url": "https://puckpedia.com/player/simon-edvinsson?utm_source=email&utm_medium=email&utm_campaign=signing&utm_content=headshot"
+    },
     {
       "id": "fd9ff484c3798459d54c",
       "title": "Alexander Bilecki signs a 3-year, $3.02M entry-level contract with the Maple Leafs",
@@ -204,13 +211,6 @@
       "publishedAt": "2026-10-01T15:28:10.000Z",
       "category": "Contract",
       "url": "https://puckpedia.com/signing/10835?utm_source=email&utm_medium=email&utm_campaign=signing&utm_content=primary"
-    },
-    {
-      "id": "47a8bc12aad54322fc8e",
-      "title": "William Karlsson Signs a 2-Year, $13.50M Contract with the Vegas Golden Knights",
-      "publishedAt": "2026-09-30T20:04:09.000Z",
-      "category": "Contract",
-      "url": "https://puckpedia.com/signing/10834?utm_source=email&utm_medium=email&utm_campaign=signing&utm_content=primary"
     }
   ]
 }
