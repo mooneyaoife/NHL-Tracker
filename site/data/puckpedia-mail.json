@@ -1,7 +1,14 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-04T00:40:20.270Z",
+  "updatedAt": "2026-12-04T06:40:10.064Z",
   "items": [
+    {
+      "id": "51d2c4e1b903c214152b",
+      "title": "Maros Jedlicka signs a 2-year, $1.77M entry-level contract with the Avalanche",
+      "publishedAt": "2026-12-04T01:15:09.000Z",
+      "category": "Contract",
+      "url": "https://puckpedia.com/player/maros-jedlicka?utm_source=email&utm_medium=email&utm_campaign=signing&utm_content=headshot"
+    },
     {
       "id": "fa4eb4194fdb18af7f4f",
       "title": "Alex Gagne signs a 2-year, $1.85M contract with the Avalanche",
@@ -204,13 +211,6 @@
       "publishedAt": "2026-10-01T20:37:15.000Z",
       "category": "Trade",
       "url": "https://puckpedia.com/trade/1207?utm_source=email&utm_medium=email&utm_campaign=trade&utm_content=primary"
-    },
-    {
-      "id": "a1b186cff2e1115894e6",
-      "title": "Tristan Luneau Signs a 6-Year, $43.20M Contract with the Anaheim Ducks",
-      "publishedAt": "2026-10-01T18:58:12.000Z",
-      "category": "Contract",
-      "url": "https://puckpedia.com/signing/10836?utm_source=email&utm_medium=email&utm_campaign=signing&utm_content=primary"
     }
   ]
 }
