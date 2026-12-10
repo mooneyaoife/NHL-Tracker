@@ -1,7 +1,14 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-10T00:40:19.441Z",
+  "updatedAt": "2026-12-10T06:40:11.218Z",
   "items": [
+    {
+      "id": "0f84efc7bd1e20797de4",
+      "title": "Owen Griffin signs a 3-year, $2.99M entry-level contract with the Blue Jackets",
+      "publishedAt": "2026-12-10T05:02:04.000Z",
+      "category": "Contract",
+      "url": "https://puckpedia.com/player/owen-griffin?utm_source=email&utm_medium=email&utm_campaign=signing&utm_content=headshot"
+    },
     {
       "id": "9ac3c65661a6251f9bb2",
       "title": "Jaxon Cover signs a 3-year, $3.23M entry-level contract with the Senators",
@@ -204,13 +211,6 @@
       "publishedAt": "2026-10-09T23:10:17.000Z",
       "category": "Trade",
       "url": "https://puckpedia.com/trade/1209?utm_source=email&utm_medium=email&utm_campaign=trade&utm_content=primary"
-    },
-    {
-      "id": "4d4b65a0168a83a5ca03",
-      "title": "The Edmonton Oilers acquire Filip Hallander from the Pittsburgh Penguins for Spencer Stastney",
-      "publishedAt": "2026-10-07T16:39:16.000Z",
-      "category": "Trade",
-      "url": "https://puckpedia.com/trade/1208?utm_source=email&utm_medium=email&utm_campaign=trade&utm_content=primary"
     }
   ]
 }
