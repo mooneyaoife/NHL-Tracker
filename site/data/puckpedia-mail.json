@@ -1,7 +1,14 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-09T18:40:16.382Z",
+  "updatedAt": "2026-12-10T00:40:19.441Z",
   "items": [
+    {
+      "id": "9ac3c65661a6251f9bb2",
+      "title": "Jaxon Cover signs a 3-year, $3.23M entry-level contract with the Senators",
+      "publishedAt": "2026-12-09T21:36:04.000Z",
+      "category": "Contract",
+      "url": "https://puckpedia.com/player/jaxon-cover?utm_source=email&utm_medium=email&utm_campaign=signing&utm_content=headshot"
+    },
     {
       "id": "d794bf358797b5812442",
       "title": "Vladimir Tarasenko signs a 1-year, $2.69M contract with the Rangers",
@@ -204,13 +211,6 @@
       "publishedAt": "2026-10-07T16:39:16.000Z",
       "category": "Trade",
       "url": "https://puckpedia.com/trade/1208?utm_source=email&utm_medium=email&utm_campaign=trade&utm_content=primary"
-    },
-    {
-      "id": "09e67c89992b2449973f",
-      "title": "Vladim?r Draveck? Signs a 3-Year, $3.02M Contract with the New York Islanders",
-      "publishedAt": "2026-10-07T15:31:10.000Z",
-      "category": "Contract",
-      "url": "https://puckpedia.com/signing/10838?utm_source=email&utm_medium=email&utm_campaign=signing&utm_content=primary"
     }
   ]
 }
