@@ -1,7 +1,14 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-11T00:40:11.903Z",
+  "updatedAt": "2026-12-11T06:40:12.344Z",
   "items": [
+    {
+      "id": "7ce3249e2d2fa3a051ca",
+      "title": "Sabres acquire Schneider from the Rangers",
+      "publishedAt": "2026-12-11T03:08:11.000Z",
+      "category": "Trade",
+      "url": "https://puckpedia.com/team/buffalo-sabres?utm_source=email&utm_medium=email&utm_campaign=trade&utm_content=team_logo"
+    },
     {
       "id": "0f84efc7bd1e20797de4",
       "title": "Owen Griffin signs a 3-year, $2.99M entry-level contract with the Blue Jackets",
@@ -204,13 +211,6 @@
       "publishedAt": "2026-10-10T18:48:09.000Z",
       "category": "Contract",
       "url": "https://puckpedia.com/signing/10839?utm_source=email&utm_medium=email&utm_campaign=signing&utm_content=primary"
-    },
-    {
-      "id": "5c57e39e42e5364d5b9e",
-      "title": "The Nashville Predators acquire Jayden Struble from the Montreal Canadiens for a 2027 2nd round pick (VGK)",
-      "publishedAt": "2026-10-09T23:10:17.000Z",
-      "category": "Trade",
-      "url": "https://puckpedia.com/trade/1209?utm_source=email&utm_medium=email&utm_campaign=trade&utm_content=primary"
     }
   ]
 }
