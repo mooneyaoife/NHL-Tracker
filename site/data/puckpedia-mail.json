@@ -1,7 +1,14 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-12T18:40:10.408Z",
+  "updatedAt": "2026-12-13T00:40:26.483Z",
   "items": [
+    {
+      "id": "ca5d95b4f7c3432b4e2b",
+      "title": "Ty Gallagher signs a 2-year, $1.91M entry-level contract with the Bruins",
+      "publishedAt": "2026-12-12T22:23:05.000Z",
+      "category": "Contract",
+      "url": "https://puckpedia.com/player/ty-gallagher?utm_source=email&utm_medium=email&utm_campaign=signing&utm_content=headshot"
+    },
     {
       "id": "9ac71af412ae362f0480",
       "title": "Flyers acquire Portillo from the Kings",
@@ -204,13 +211,6 @@
       "publishedAt": "2026-10-15T22:06:17.000Z",
       "category": "Trade",
       "url": "https://puckpedia.com/trade/1211?utm_source=email&utm_medium=email&utm_campaign=trade&utm_content=primary"
-    },
-    {
-      "id": "745a8fa887814029d3d0",
-      "title": "Alex Debrincat Signs a 7-Year, $91.00M Contract with the Detroit Red Wings",
-      "publishedAt": "2026-10-14T01:02:10.000Z",
-      "category": "Contract",
-      "url": "https://puckpedia.com/signing/10840?utm_source=email&utm_medium=email&utm_campaign=signing&utm_content=primary"
     }
   ]
 }
