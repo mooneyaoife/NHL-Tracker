@@ -1,7 +1,14 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-13T18:40:11.402Z",
+  "updatedAt": "2026-12-14T00:40:12.164Z",
   "items": [
+    {
+      "id": "f7770c4583888ba114a7",
+      "title": "Ducks acquire Roobroeck from the Rangers",
+      "publishedAt": "2026-12-13T20:36:12.000Z",
+      "category": "Trade",
+      "url": "https://puckpedia.com/team/anaheim-ducks?utm_source=email&utm_medium=email&utm_campaign=trade&utm_content=team_logo"
+    },
     {
       "id": "ca5d95b4f7c3432b4e2b",
       "title": "Ty Gallagher signs a 2-year, $1.91M entry-level contract with the Bruins",
@@ -204,13 +211,6 @@
       "publishedAt": "2026-10-16T01:21:13.000Z",
       "category": "Contract",
       "url": "https://puckpedia.com/signing/10841?utm_source=email&utm_medium=email&utm_campaign=signing&utm_content=primary"
-    },
-    {
-      "id": "e589711bc0e6c29fa08b",
-      "title": "The Toronto Maple Leafs acquire Aatu R?ty from the Vancouver Canucks for Jacob Quillan and Brandon Buhr",
-      "publishedAt": "2026-10-15T22:06:17.000Z",
-      "category": "Trade",
-      "url": "https://puckpedia.com/trade/1211?utm_source=email&utm_medium=email&utm_campaign=trade&utm_content=primary"
     }
   ]
 }
