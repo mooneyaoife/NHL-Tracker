@@ -1,7 +1,14 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-14T00:40:12.164Z",
+  "updatedAt": "2026-12-15T18:40:11.644Z",
   "items": [
+    {
+      "id": "da66fa1928914b8ae47b",
+      "title": "Arthur Kaliyev signs a 1-year, $850K contract with the Wild",
+      "publishedAt": "2026-12-15T18:11:05.000Z",
+      "category": "Contract",
+      "url": "https://puckpedia.com/player/arthur-kaliyev?utm_source=email&utm_medium=email&utm_campaign=signing&utm_content=headshot"
+    },
     {
       "id": "f7770c4583888ba114a7",
       "title": "Ducks acquire Roobroeck from the Rangers",
@@ -204,13 +211,6 @@
       "publishedAt": "2026-10-21T17:22:12.000Z",
       "category": "Contract",
       "url": "https://puckpedia.com/signing/10842?utm_source=email&utm_medium=email&utm_campaign=signing&utm_content=primary"
-    },
-    {
-      "id": "531c209c01f338111377",
-      "title": "David Perron Signs a 1-Year, $850K Contract with the Dallas Stars",
-      "publishedAt": "2026-10-16T01:21:13.000Z",
-      "category": "Contract",
-      "url": "https://puckpedia.com/signing/10841?utm_source=email&utm_medium=email&utm_campaign=signing&utm_content=primary"
     }
   ]
 }
