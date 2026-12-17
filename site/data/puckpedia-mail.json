@@ -1,7 +1,21 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-15T18:40:11.644Z",
+  "updatedAt": "2026-12-17T00:40:10.736Z",
   "items": [
+    {
+      "id": "e748a6ae9b78a9f69133",
+      "title": "Oilers acquire Brazeau from the Penguins",
+      "publishedAt": "2026-12-17T00:19:12.000Z",
+      "category": "Trade",
+      "url": "https://puckpedia.com/team/edmonton-oilers?utm_source=email&utm_medium=email&utm_campaign=trade&utm_content=team_logo"
+    },
+    {
+      "id": "722e7ee0c1890ac437cf",
+      "title": "Rangers acquire Mancini from the Canucks",
+      "publishedAt": "2026-12-16T20:20:14.000Z",
+      "category": "Trade",
+      "url": "https://puckpedia.com/team/new-york-rangers?utm_source=email&utm_medium=email&utm_campaign=trade&utm_content=team_logo"
+    },
     {
       "id": "da66fa1928914b8ae47b",
       "title": "Arthur Kaliyev signs a 1-year, $850K contract with the Wild",
@@ -197,20 +211,6 @@
       "publishedAt": "2026-10-23T16:34:11.000Z",
       "category": "Trade",
       "url": "https://puckpedia.com/team/new-jersey-devils?utm_source=email&utm_medium=email&utm_campaign=trade&utm_content=team_logo"
-    },
-    {
-      "id": "913362bd9fdc0cc3c250",
-      "title": "Luke Glendening signs a 1-year, $850K contract with the Rangers",
-      "publishedAt": "2026-10-22T22:17:07.000Z",
-      "category": "Contract",
-      "url": "https://puckpedia.com/team/new-york-rangers?utm_source=email&utm_medium=email&utm_campaign=signing&utm_content=team_logo"
-    },
-    {
-      "id": "c844b4b6733a75ae0c95",
-      "title": "Marat Khusnutdinov Signs a 3-Year, $11.85M Contract with the Boston Bruins",
-      "publishedAt": "2026-10-21T17:22:12.000Z",
-      "category": "Contract",
-      "url": "https://puckpedia.com/signing/10842?utm_source=email&utm_medium=email&utm_campaign=signing&utm_content=primary"
     }
   ]
 }
