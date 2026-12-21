@@ -1,7 +1,14 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-17T00:40:10.736Z",
+  "updatedAt": "2026-12-21T18:40:12.997Z",
   "items": [
+    {
+      "id": "880931c285b0c7493aa7",
+      "title": "Morgan Barron signs a 7-year, $31.5M contract with the Jets",
+      "publishedAt": "2026-12-21T17:31:05.000Z",
+      "category": "Contract",
+      "url": "https://puckpedia.com/player/morgan-barron?utm_source=email&utm_medium=email&utm_campaign=signing&utm_content=headshot"
+    },
     {
       "id": "e748a6ae9b78a9f69133",
       "title": "Oilers acquire Brazeau from the Penguins",
@@ -204,13 +211,6 @@
       "publishedAt": "2026-10-23T22:40:08.000Z",
       "category": "Contract",
       "url": "https://puckpedia.com/player/artyom-duda?utm_source=email&utm_medium=email&utm_campaign=signing&utm_content=headshot"
-    },
-    {
-      "id": "faf997febb772d4b8fe1",
-      "title": "Devils acquire Hellebuyck from the Jets",
-      "publishedAt": "2026-10-23T16:34:11.000Z",
-      "category": "Trade",
-      "url": "https://puckpedia.com/team/new-jersey-devils?utm_source=email&utm_medium=email&utm_campaign=trade&utm_content=team_logo"
     }
   ]
 }
