@@ -1,7 +1,14 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-21T18:40:12.997Z",
+  "updatedAt": "2026-12-22T18:40:09.854Z",
   "items": [
+    {
+      "id": "9e73da4a37d73b84960f",
+      "title": "Tye Kartye signs a 4-year, $18M contract with the Rangers",
+      "publishedAt": "2026-12-22T15:02:06.000Z",
+      "category": "Contract",
+      "url": "https://puckpedia.com/player/tye-kartye?utm_source=email&utm_medium=email&utm_campaign=signing&utm_content=headshot"
+    },
     {
       "id": "880931c285b0c7493aa7",
       "title": "Morgan Barron signs a 7-year, $31.5M contract with the Jets",
@@ -204,13 +211,6 @@
       "publishedAt": "2026-10-25T16:57:09.000Z",
       "category": "Contract",
       "url": "https://puckpedia.com/player/james-reimer?utm_source=email&utm_medium=email&utm_campaign=signing&utm_content=headshot"
-    },
-    {
-      "id": "dcafbe0b9b57f30e6fa0",
-      "title": "Artyom Duda signs a 2-year, $1.85M contract with the Mammoth",
-      "publishedAt": "2026-10-23T22:40:08.000Z",
-      "category": "Contract",
-      "url": "https://puckpedia.com/player/artyom-duda?utm_source=email&utm_medium=email&utm_campaign=signing&utm_content=headshot"
     }
   ]
 }
