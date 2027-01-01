@@ -1,7 +1,14 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-31T18:40:13.319Z",
+  "updatedAt": "2027-01-01T18:40:13.280Z",
   "items": [
+    {
+      "id": "3176e23e8136bd5df673",
+      "title": "Joseph Veleno signs a 2-year, $3.2M contract with the Rangers",
+      "publishedAt": "2027-01-01T15:24:04.000Z",
+      "category": "Contract",
+      "url": "https://puckpedia.com/player/joseph-veleno?utm_source=email&utm_medium=email&utm_campaign=signing&utm_content=headshot"
+    },
     {
       "id": "356a73d91c5d1ae3a477",
       "title": "Kurban Limatov signs a 3-year, $2.97M entry-level contract with the Hurricanes",
@@ -204,13 +211,6 @@
       "publishedAt": "2026-11-05T22:26:07.000Z",
       "category": "Contract",
       "url": "https://puckpedia.com/player/ben-hutton?utm_source=email&utm_medium=email&utm_campaign=signing&utm_content=headshot"
-    },
-    {
-      "id": "7b3f99e6535c170f2139",
-      "title": "Kraken acquire Wood from the Predators",
-      "publishedAt": "2026-11-01T22:26:09.000Z",
-      "category": "Trade",
-      "url": "https://puckpedia.com/team/seattle-kraken?utm_source=email&utm_medium=email&utm_campaign=trade&utm_content=team_logo"
     }
   ]
 }
